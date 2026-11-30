@@ -3,7 +3,7 @@ FROM python:3.12-slim
 ENV VIRTUAL_ENV=/opt/venv
 
 # Create a virtual environment
-RUN python -m venv $VIRTUAL_ENV
+RUN python -m venv "$VIRTUAL_ENV"
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
 
 # Create non-root user
