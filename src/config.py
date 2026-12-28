@@ -14,7 +14,6 @@ class Settings(BaseSettings):
 
     GOOGLE_CLOUD_PROJECT: str
     GOOGLE_CLOUD_LOCATION: str = Field(default="us-central1")
-    GOOGLE_APPLICATION_CREDENTIALS: str
 
     MODEL_NAME: str = Field(default="gemini-2.0-flash-lite")
     MAX_OUTPUT_TOKENS: str = Field(default="8192")
